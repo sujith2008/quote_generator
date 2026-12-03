@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Quote Generator</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>✨ Quote Generator</h1>
+        <p class="subtitle">Get inspired with a new quote!</p>
+
+        <div class="quote-box">
+
+            <p id="quote">
+                Click the button to generate a quote.
+            </p>
+
+            <h3 id="author">— Author</h3>
+
+            <button id="generateBtn">
+                Generate New Quote
+            </button>
+
+        </div>
+
+        <h2>📚 Quote History</h2>
+
+        <div id="history">
+            <p>Your previous quotes will appear here.</p>
+        </div>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
